@@ -21,6 +21,7 @@
         ul { padding-left: 20px; margin-bottom: 12px; }
         .update-date { color: #888; font-size: 0.85em; margin-bottom: 24px; }
         .contact { background: #f7f7f7; padding: 14px 18px; border-radius: 8px; margin-top: 20px; }
+        .app-overview { margin-top: 16px; }
         a { color: #007aff; text-decoration: none; }
         @media (prefers-color-scheme: dark) {
             body { background: #1c1c1e; color: #e5e5e7; }
@@ -252,6 +253,10 @@
     <p><strong>Email:</strong> <a href="mailto:arthur.dy.lee@gmail.com">arthur.dy.lee@gmail.com</a></p>
 </div>
 
+<template id="financefreedom-overview">
+    <p class="app-overview"><a href="../../projects_publish/en/financefreedom/landing-page/">FinanceFreedom app overview</a></p>
+</template>
+
 </main>
 
 <main id="lumame-policy" hidden>
@@ -299,11 +304,16 @@
     (function() {
         var params = new URLSearchParams(window.location.search);
         var appName = params.get('name') || params.get('app') || 'Our App';
-        if (appName.trim().toLowerCase() === 'lumame') {
+        var appKey = appName.trim().toLowerCase();
+        if (appKey === 'lumame') {
             document.getElementById('general-policy').hidden = true;
             document.getElementById('lumame-policy').hidden = false;
             document.title = 'Privacy Policy - LumaMe';
             return;
+        }
+        if (appKey === 'financefreedom') {
+            var overview = document.getElementById('financefreedom-overview');
+            overview.replaceWith(overview.content.cloneNode(true));
         }
         var els = document.querySelectorAll('.app-name');
         for (var i = 0; i < els.length; i++) {
