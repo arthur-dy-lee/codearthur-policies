@@ -882,8 +882,8 @@
           "regular": "22.99"
         }
       },
-      "holiday": "blackFriday",
-      "holidayEndsAt": "2026-11-30T00:00:00Z"
+      "holiday": "cyberMonday",
+      "holidayEndsAt": "2026-12-02T00:00:00Z"
     },
     {
       "productID": "com.codearthur.matrixApps.SilenceCut.pro.lifetime",
@@ -1766,8 +1766,8 @@
           "regular": "29.99"
         }
       },
-      "holiday": "blackFriday",
-      "holidayEndsAt": "2026-11-30T00:00:00Z"
+      "holiday": "cyberMonday",
+      "holidayEndsAt": "2026-12-02T00:00:00Z"
     },
     {
       "productID": "com.codearthur.matrixapps.lumame.pro.lifetime",
@@ -2650,8 +2650,8 @@
           "regular": "5.99"
         }
       },
-      "holiday": "blackFriday",
-      "holidayEndsAt": "2026-11-30T00:00:00Z"
+      "holiday": "cyberMonday",
+      "holidayEndsAt": "2026-12-02T00:00:00Z"
     }
   ]
 }
