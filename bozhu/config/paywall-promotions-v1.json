@@ -3,20 +3,172 @@
   "automaticPromotions": [
     {
       "productID": "com.codearthur.matrixApps.SilenceCut.pro.lifetime",
-      "startsAt": "2026-12-13T00:00:00Z",
-      "endsAt": "2026-12-15T00:00:00Z",
+      "startsAt": "2026-12-12T19:00:00Z",
+      "endsAt": "2026-12-14T19:00:00Z",
       "storefronts": {
         "AFG": {
           "currency": "USD",
           "sale": "19.99",
           "regular": "24.99"
         },
-        "AGO": {
+        "ARE": {
+          "currency": "AED",
+          "sale": "79.99",
+          "regular": "99.99"
+        },
+        "ARM": {
+          "currency": "USD",
+          "sale": "22.99",
+          "regular": "29.99"
+        },
+        "AZE": {
+          "currency": "USD",
+          "sale": "22.99",
+          "regular": "29.99"
+        },
+        "BHR": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "29.99"
+        },
+        "BLR": {
+          "currency": "USD",
+          "sale": "22.99",
+          "regular": "29.99"
+        },
+        "BTN": {
           "currency": "USD",
           "sale": "19.99",
           "regular": "24.99"
         },
-        "AIA": {
+        "EGY": {
+          "currency": "EGP",
+          "sale": "1199.99",
+          "regular": "1299.99"
+        },
+        "GEO": {
+          "currency": "USD",
+          "sale": "22.99",
+          "regular": "29.99"
+        },
+        "IND": {
+          "currency": "INR",
+          "sale": "1999.0",
+          "regular": "2499.0"
+        },
+        "JOR": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "KAZ": {
+          "currency": "KZT",
+          "sale": "11990.0",
+          "regular": "14990.0"
+        },
+        "KEN": {
+          "currency": "USD",
+          "sale": "22.99",
+          "regular": "29.99"
+        },
+        "KGZ": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "29.99"
+        },
+        "KWT": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "LBN": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "MDV": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "MMR": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "MUS": {
+          "currency": "USD",
+          "sale": "22.99",
+          "regular": "29.99"
+        },
+        "NPL": {
+          "currency": "USD",
+          "sale": "22.99",
+          "regular": "29.99"
+        },
+        "OMN": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "PAK": {
+          "currency": "PKR",
+          "sale": "4900.0",
+          "regular": "6900.0"
+        },
+        "QAT": {
+          "currency": "QAR",
+          "sale": "69.99",
+          "regular": "99.99"
+        },
+        "RUS": {
+          "currency": "RUB",
+          "sale": "1790.0",
+          "regular": "2290.0"
+        },
+        "SAU": {
+          "currency": "SAR",
+          "sale": "89.99",
+          "regular": "99.99"
+        },
+        "SYC": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "TJK": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "29.99"
+        },
+        "TKM": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "UGA": {
+          "currency": "USD",
+          "sale": "22.99",
+          "regular": "29.99"
+        },
+        "UZB": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "29.99"
+        },
+        "YEM": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        }
+      }
+    },
+    {
+      "productID": "com.codearthur.matrixApps.SilenceCut.pro.lifetime",
+      "startsAt": "2026-12-13T00:00:00Z",
+      "endsAt": "2026-12-15T00:00:00Z",
+      "storefronts": {
+        "AGO": {
           "currency": "USD",
           "sale": "19.99",
           "regular": "24.99"
@@ -26,38 +178,13 @@
           "sale": "22.99",
           "regular": "29.99"
         },
-        "ARE": {
-          "currency": "AED",
-          "sale": "79.99",
-          "regular": "99.99"
-        },
         "ARG": {
           "currency": "USD",
           "sale": "19.99",
           "regular": "24.99"
         },
-        "ARM": {
-          "currency": "USD",
-          "sale": "22.99",
-          "regular": "29.99"
-        },
-        "ATG": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "AUS": {
-          "currency": "AUD",
-          "sale": "29.99",
-          "regular": "39.99"
-        },
         "AUT": {
           "currency": "EUR",
-          "sale": "22.99",
-          "regular": "29.99"
-        },
-        "AZE": {
-          "currency": "USD",
           "sale": "22.99",
           "regular": "29.99"
         },
@@ -81,35 +208,10 @@
           "sale": "22.99",
           "regular": "29.99"
         },
-        "BHR": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "29.99"
-        },
-        "BHS": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "29.99"
-        },
         "BIH": {
           "currency": "EUR",
           "sale": "22.99",
           "regular": "29.99"
-        },
-        "BLR": {
-          "currency": "USD",
-          "sale": "22.99",
-          "regular": "29.99"
-        },
-        "BLZ": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "BMU": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
         },
         "BOL": {
           "currency": "USD",
@@ -121,30 +223,10 @@
           "sale": "129.9",
           "regular": "149.9"
         },
-        "BRB": {
-          "currency": "USD",
-          "sale": "22.99",
-          "regular": "29.99"
-        },
-        "BRN": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "BTN": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
         "BWA": {
           "currency": "USD",
           "sale": "19.99",
           "regular": "24.99"
-        },
-        "CAN": {
-          "currency": "CAD",
-          "sale": "24.99",
-          "regular": "34.99"
         },
         "CHE": {
           "currency": "CHF",
@@ -155,11 +237,6 @@
           "currency": "CLP",
           "sale": "22990",
           "regular": "29990"
-        },
-        "CHN": {
-          "currency": "CNY",
-          "sale": "148.0",
-          "regular": "168.0"
         },
         "CIV": {
           "currency": "USD",
@@ -196,11 +273,6 @@
           "sale": "19.99",
           "regular": "24.99"
         },
-        "CYM": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
         "CYP": {
           "currency": "EUR",
           "sale": "22.99",
@@ -215,11 +287,6 @@
           "currency": "EUR",
           "sale": "22.99",
           "regular": "29.99"
-        },
-        "DMA": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
         },
         "DNK": {
           "currency": "DKK",
@@ -241,11 +308,6 @@
           "sale": "19.99",
           "regular": "24.99"
         },
-        "EGY": {
-          "currency": "EGP",
-          "sale": "1199.99",
-          "regular": "1299.99"
-        },
         "ESP": {
           "currency": "EUR",
           "sale": "22.99",
@@ -261,20 +323,10 @@
           "sale": "22.99",
           "regular": "29.99"
         },
-        "FJI": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
         "FRA": {
           "currency": "EUR",
           "sale": "22.99",
           "regular": "29.99"
-        },
-        "FSM": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
         },
         "GAB": {
           "currency": "USD",
@@ -285,11 +337,6 @@
           "currency": "GBP",
           "sale": "19.99",
           "regular": "24.99"
-        },
-        "GEO": {
-          "currency": "USD",
-          "sale": "22.99",
-          "regular": "29.99"
         },
         "GHA": {
           "currency": "USD",
@@ -311,11 +358,6 @@
           "sale": "22.99",
           "regular": "29.99"
         },
-        "GRD": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
         "GTM": {
           "currency": "USD",
           "sale": "19.99",
@@ -325,11 +367,6 @@
           "currency": "USD",
           "sale": "19.99",
           "regular": "24.99"
-        },
-        "HKG": {
-          "currency": "HKD",
-          "sale": "148.0",
-          "regular": "188.0"
         },
         "HND": {
           "currency": "USD",
@@ -345,16 +382,6 @@
           "currency": "HUF",
           "sale": "8990",
           "regular": "9990"
-        },
-        "IDN": {
-          "currency": "IDR",
-          "sale": "399000",
-          "regular": "499000"
-        },
-        "IND": {
-          "currency": "INR",
-          "sale": "1999.0",
-          "regular": "2499.0"
         },
         "IRL": {
           "currency": "EUR",
@@ -381,82 +408,12 @@
           "sale": "22.99",
           "regular": "29.99"
         },
-        "JAM": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "JOR": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "JPN": {
-          "currency": "JPY",
-          "sale": "3000",
-          "regular": "4000"
-        },
-        "KAZ": {
-          "currency": "KZT",
-          "sale": "11990.0",
-          "regular": "14990.0"
-        },
-        "KEN": {
-          "currency": "USD",
-          "sale": "22.99",
-          "regular": "29.99"
-        },
-        "KGZ": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "29.99"
-        },
-        "KHM": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "29.99"
-        },
-        "KNA": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "KOR": {
-          "currency": "KRW",
-          "sale": "33000",
-          "regular": "44000"
-        },
-        "KWT": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "LAO": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "29.99"
-        },
-        "LBN": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
         "LBR": {
           "currency": "USD",
           "sale": "19.99",
           "regular": "24.99"
         },
         "LBY": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "LCA": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "LKA": {
           "currency": "USD",
           "sale": "19.99",
           "regular": "24.99"
@@ -476,11 +433,6 @@
           "sale": "22.99",
           "regular": "29.99"
         },
-        "MAC": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
         "MAR": {
           "currency": "USD",
           "sale": "22.99",
@@ -495,16 +447,6 @@
           "currency": "USD",
           "sale": "19.99",
           "regular": "24.99"
-        },
-        "MDV": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "MEX": {
-          "currency": "MXN",
-          "sale": "399.0",
-          "regular": "499.0"
         },
         "MKD": {
           "currency": "USD",
@@ -521,20 +463,10 @@
           "sale": "22.99",
           "regular": "29.99"
         },
-        "MMR": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
         "MNE": {
           "currency": "EUR",
           "sale": "19.99",
           "regular": "22.99"
-        },
-        "MNG": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
         },
         "MOZ": {
           "currency": "USD",
@@ -546,25 +478,10 @@
           "sale": "19.99",
           "regular": "24.99"
         },
-        "MSR": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "MUS": {
-          "currency": "USD",
-          "sale": "22.99",
-          "regular": "29.99"
-        },
         "MWI": {
           "currency": "USD",
           "sale": "19.99",
           "regular": "24.99"
-        },
-        "MYS": {
-          "currency": "MYR",
-          "sale": "99.9",
-          "regular": "119.9"
         },
         "NAM": {
           "currency": "USD",
@@ -596,31 +513,6 @@
           "sale": "249.0",
           "regular": "299.0"
         },
-        "NPL": {
-          "currency": "USD",
-          "sale": "22.99",
-          "regular": "29.99"
-        },
-        "NRU": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "NZL": {
-          "currency": "NZD",
-          "sale": "39.99",
-          "regular": "49.99"
-        },
-        "OMN": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "PAK": {
-          "currency": "PKR",
-          "sale": "4900.0",
-          "regular": "6900.0"
-        },
         "PAN": {
           "currency": "USD",
           "sale": "19.99",
@@ -630,21 +522,6 @@
           "currency": "PEN",
           "sale": "89.9",
           "regular": "99.9"
-        },
-        "PHL": {
-          "currency": "PHP",
-          "sale": "1290.0",
-          "regular": "1490.0"
-        },
-        "PLW": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "PNG": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
         },
         "PRT": {
           "currency": "EUR",
@@ -656,45 +533,20 @@
           "sale": "19.99",
           "regular": "24.99"
         },
-        "QAT": {
-          "currency": "QAR",
-          "sale": "69.99",
-          "regular": "99.99"
-        },
         "ROU": {
           "currency": "RON",
           "sale": "99.99",
           "regular": "129.99"
-        },
-        "RUS": {
-          "currency": "RUB",
-          "sale": "1790.0",
-          "regular": "2290.0"
         },
         "RWA": {
           "currency": "USD",
           "sale": "22.99",
           "regular": "24.99"
         },
-        "SAU": {
-          "currency": "SAR",
-          "sale": "89.99",
-          "regular": "99.99"
-        },
         "SEN": {
           "currency": "USD",
           "sale": "22.99",
           "regular": "29.99"
-        },
-        "SGP": {
-          "currency": "SGD",
-          "sale": "29.98",
-          "regular": "34.98"
-        },
-        "SLB": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
         },
         "SLE": {
           "currency": "USD",
@@ -741,42 +593,7 @@
           "sale": "19.99",
           "regular": "24.99"
         },
-        "SYC": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "TCA": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
         "TCD": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "THA": {
-          "currency": "THB",
-          "sale": "699.0",
-          "regular": "999.0"
-        },
-        "TJK": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "29.99"
-        },
-        "TKM": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "TON": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "TTO": {
           "currency": "USD",
           "sale": "19.99",
           "regular": "24.99"
@@ -786,20 +603,10 @@
           "sale": "19.99",
           "regular": "24.99"
         },
-        "TWN": {
-          "currency": "TWD",
-          "sale": "690",
-          "regular": "790"
-        },
         "TZA": {
           "currency": "TZS",
           "sale": "59900.0",
           "regular": "69900.0"
-        },
-        "UGA": {
-          "currency": "USD",
-          "sale": "22.99",
-          "regular": "29.99"
         },
         "UKR": {
           "currency": "USD",
@@ -811,37 +618,7 @@
           "sale": "19.99",
           "regular": "24.99"
         },
-        "USA": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "UZB": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "29.99"
-        },
-        "VCT": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
         "VEN": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "VGB": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
-        },
-        "VNM": {
-          "currency": "VND",
-          "sale": "599000",
-          "regular": "799000"
-        },
-        "VUT": {
           "currency": "USD",
           "sale": "19.99",
           "regular": "24.99"
@@ -850,11 +627,6 @@
           "currency": "EUR",
           "sale": "22.99",
           "regular": "29.99"
-        },
-        "YEM": {
-          "currency": "USD",
-          "sale": "19.99",
-          "regular": "24.99"
         },
         "ZAF": {
           "currency": "ZAR",
@@ -870,6 +642,262 @@
           "currency": "USD",
           "sale": "22.99",
           "regular": "29.99"
+        }
+      }
+    },
+    {
+      "productID": "com.codearthur.matrixApps.SilenceCut.pro.lifetime",
+      "startsAt": "2026-12-13T04:00:00Z",
+      "endsAt": "2026-12-15T04:00:00Z",
+      "storefronts": {
+        "AIA": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "ATG": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "BHS": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "29.99"
+        },
+        "BLZ": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "BMU": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "BRB": {
+          "currency": "USD",
+          "sale": "22.99",
+          "regular": "29.99"
+        },
+        "CAN": {
+          "currency": "CAD",
+          "sale": "24.99",
+          "regular": "34.99"
+        },
+        "CYM": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "DMA": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "GRD": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "JAM": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "KNA": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "LCA": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "MEX": {
+          "currency": "MXN",
+          "sale": "399.0",
+          "regular": "499.0"
+        },
+        "MSR": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "TCA": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "TTO": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "USA": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "VCT": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "VGB": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        }
+      }
+    },
+    {
+      "productID": "com.codearthur.matrixApps.SilenceCut.pro.lifetime",
+      "startsAt": "2026-12-12T18:00:00Z",
+      "endsAt": "2026-12-14T18:00:00Z",
+      "storefronts": {
+        "AUS": {
+          "currency": "AUD",
+          "sale": "29.99",
+          "regular": "39.99"
+        }
+      }
+    },
+    {
+      "productID": "com.codearthur.matrixApps.SilenceCut.pro.lifetime",
+      "startsAt": "2026-12-12T15:00:00Z",
+      "endsAt": "2026-12-14T15:00:00Z",
+      "storefronts": {
+        "BRN": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "CHN": {
+          "currency": "CNY",
+          "sale": "148.0",
+          "regular": "168.0"
+        },
+        "FJI": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "FSM": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "HKG": {
+          "currency": "HKD",
+          "sale": "148.0",
+          "regular": "188.0"
+        },
+        "IDN": {
+          "currency": "IDR",
+          "sale": "399000",
+          "regular": "499000"
+        },
+        "JPN": {
+          "currency": "JPY",
+          "sale": "3000",
+          "regular": "4000"
+        },
+        "KHM": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "29.99"
+        },
+        "KOR": {
+          "currency": "KRW",
+          "sale": "33000",
+          "regular": "44000"
+        },
+        "LAO": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "29.99"
+        },
+        "LKA": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "MAC": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "MNG": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "MYS": {
+          "currency": "MYR",
+          "sale": "99.9",
+          "regular": "119.9"
+        },
+        "NRU": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "NZL": {
+          "currency": "NZD",
+          "sale": "39.99",
+          "regular": "49.99"
+        },
+        "PHL": {
+          "currency": "PHP",
+          "sale": "1290.0",
+          "regular": "1490.0"
+        },
+        "PLW": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "PNG": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "SGP": {
+          "currency": "SGD",
+          "sale": "29.98",
+          "regular": "34.98"
+        },
+        "SLB": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "THA": {
+          "currency": "THB",
+          "sale": "699.0",
+          "regular": "999.0"
+        },
+        "TON": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
+        },
+        "TWN": {
+          "currency": "TWD",
+          "sale": "690",
+          "regular": "790"
+        },
+        "VNM": {
+          "currency": "VND",
+          "sale": "599000",
+          "regular": "799000"
+        },
+        "VUT": {
+          "currency": "USD",
+          "sale": "19.99",
+          "regular": "24.99"
         }
       }
     }
