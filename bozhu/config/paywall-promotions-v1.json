@@ -133,11 +133,6 @@
           "sale": "17.99",
           "regular": "34.99"
         },
-        "BHR": {
-          "currency": "USD",
-          "sale": "14.99",
-          "regular": "29.99"
-        },
         "BLR": {
           "currency": "USD",
           "sale": "17.99",
@@ -222,11 +217,6 @@
           "currency": "PKR",
           "sale": "3900.0",
           "regular": "7900.0"
-        },
-        "QAT": {
-          "currency": "QAR",
-          "sale": "49.99",
-          "regular": "99.99"
         },
         "RUS": {
           "currency": "RUB",
@@ -1783,6 +1773,43 @@
     },
     {
       "productID": "com.codearthur.matrixapps.prompttempo.pro.lifetime",
+      "startsAt": "2026-12-14T19:00:00Z",
+      "endsAt": "2026-12-20T19:00:00Z",
+      "storefronts": {
+        "BHR": {
+          "currency": "USD",
+          "sale": "14.99",
+          "regular": "29.99"
+        }
+      },
+      "regionalHoliday": {
+        "id": "bahrainNationalDay",
+        "labels": {
+          "en": "Bahrain National Day Sale",
+          "zh-Hans": "巴林国庆节优惠",
+          "zh-Hant": "巴林國慶節優惠",
+          "ar": "عرض العيد الوطني البحريني"
+        }
+      },
+      "holiday": "christmas",
+      "holidayEndsAt": "2026-12-20T19:00:00Z"
+    },
+    {
+      "productID": "com.codearthur.matrixapps.prompttempo.pro.lifetime",
+      "startsAt": "2026-12-20T19:00:00Z",
+      "endsAt": "2026-12-26T19:00:00Z",
+      "storefronts": {
+        "BHR": {
+          "currency": "USD",
+          "sale": "14.99",
+          "regular": "29.99"
+        }
+      },
+      "holiday": "christmas",
+      "holidayEndsAt": "2026-12-26T19:00:00Z"
+    },
+    {
+      "productID": "com.codearthur.matrixapps.prompttempo.pro.lifetime",
       "startsAt": "2026-12-14T15:00:00Z",
       "endsAt": "2026-12-26T15:00:00Z",
       "storefronts": {
@@ -2137,6 +2164,43 @@
       },
       "holiday": "boxingDay",
       "holidayEndsAt": "2026-12-26T15:00:00Z"
+    },
+    {
+      "productID": "com.codearthur.matrixapps.prompttempo.pro.lifetime",
+      "startsAt": "2026-12-14T19:00:00Z",
+      "endsAt": "2026-12-21T19:00:00Z",
+      "storefronts": {
+        "QAT": {
+          "currency": "QAR",
+          "sale": "49.99",
+          "regular": "99.99"
+        }
+      },
+      "regionalHoliday": {
+        "id": "qatarNationalDay",
+        "labels": {
+          "en": "Qatar National Day Sale",
+          "zh-Hans": "卡塔尔国庆节优惠",
+          "zh-Hant": "卡達國慶節優惠",
+          "ar": "عرض اليوم الوطني القطري"
+        }
+      },
+      "holiday": "christmas",
+      "holidayEndsAt": "2026-12-21T19:00:00Z"
+    },
+    {
+      "productID": "com.codearthur.matrixapps.prompttempo.pro.lifetime",
+      "startsAt": "2026-12-21T19:00:00Z",
+      "endsAt": "2026-12-26T19:00:00Z",
+      "storefronts": {
+        "QAT": {
+          "currency": "QAR",
+          "sale": "49.99",
+          "regular": "99.99"
+        }
+      },
+      "holiday": "christmas",
+      "holidayEndsAt": "2026-12-26T19:00:00Z"
     }
   ]
 }
